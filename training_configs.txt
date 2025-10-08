@@ -1,0 +1,61 @@
+# Enhanced Training Configuration Examples
+
+# Basic high-accuracy training
+python enhanced_training.py \
+    --data_path "path/to/your/dataset" \
+    --output_dir "enhanced_weights" \
+    --model_name mobilenet_v3_large \
+    --epochs 50 \
+    --batch_size 32 \
+    --learning_rate 3e-4 \
+    --weight_decay 1e-4 \
+    --label_smoothing 0.1 \
+    --differential_lr \
+    --scheduler cosine \
+    --use_class_weights \
+    --early_stopping 15 \
+    --dropout_rate 0.3
+
+# High-performance training with EfficientNet
+python enhanced_training.py \
+    --data_path "path/to/your/dataset" \
+    --output_dir "efficientnet_weights" \
+    --model_name efficientnet_b0 \
+    --epochs 75 \
+    --batch_size 24 \
+    --learning_rate 2e-4 \
+    --weight_decay 5e-5 \
+    --label_smoothing 0.15 \
+    --differential_lr \
+    --scheduler plateau \
+    --use_class_weights \
+    --test_time_augmentation \
+    --early_stopping 20 \
+    --dropout_rate 0.4
+
+# Maximum accuracy training with ConvNeXt
+python enhanced_training.py \
+    --data_path "path/to/your/dataset" \
+    --output_dir "convnext_weights" \
+    --model_name convnext_tiny \
+    --epochs 100 \
+    --batch_size 16 \
+    --learning_rate 1e-4 \
+    --weight_decay 1e-3 \
+    --label_smoothing 0.2 \
+    --differential_lr \
+    --scheduler cosine \
+    --use_class_weights \
+    --test_time_augmentation \
+    --early_stopping 25 \
+    --dropout_rate 0.5
+
+# Fast training for testing
+python enhanced_training.py \
+    --data_path "path/to/your/dataset" \
+    --output_dir "quick_test" \
+    --model_name mobilenet_v3_large \
+    --epochs 10 \
+    --batch_size 64 \
+    --learning_rate 5e-4 \
+    --early_stopping 5

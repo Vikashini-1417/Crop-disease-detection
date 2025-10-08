@@ -1,0 +1,16 @@
+torch
+torchvision
+fastapi
+uvicorn[standard]
+Pillow
+requests
+python-multipart
+jinja2
+scikit-learn
+matplotlib
+seaborn
+tqdm
+numpy
+pandas
+scipy
+joblib
